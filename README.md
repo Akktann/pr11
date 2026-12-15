@@ -16,8 +16,6 @@
 
 **Способ 1.** Откройте `index.html` двойным кликом — сайт откроется в браузере. Нужен интернет.
 
-**Способ 2 (удобнее при разработке).** В VS Code установите расширение **Live Server**, нажмите правой кнопкой на `index.html` → **Open with Live Server**.
-
 ## Функции
 
 1. **Погода сейчас.** Название города, температура в °C, «ощущается как», скорость ветра (м/с) и описание погоды («Облачно», «Дождь» и т. д.).
@@ -27,6 +25,8 @@
 
 Дополнительно:
 
+- https://drive.google.com/file/d/1ziSDonuXVOcagX7M6Oaxpbfn3sNtC1wA/view?usp=sharing ссылка на презу
+- https://www.figma.com/design/IIJonYPHZd2hY1n3XgJDYu?node-id=1-2 фигма
 - поиск другого города через форму;
 - надпись «Загружаем погоду…» во время загрузки;
 - понятные сообщения, если город не найден или API недоступен;
@@ -60,9 +60,9 @@ https://geocoding-api.open-meteo.com/v1/search?name=Бишкек&count=1&languag
 
 ```json
 {
-  "results": [
-    { "name": "Бишкек", "latitude": 42.87, "longitude": 74.59 }
-  ]
+"results": [
+{ "name": "Бишкек", "latitude": 42.87, "longitude": 74.59 }
+]
 }
 ```
 
