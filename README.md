@@ -26,7 +26,7 @@
 Дополнительно:
 
 - https://drive.google.com/file/d/1ziSDonuXVOcagX7M6Oaxpbfn3sNtC1wA/view?usp=sharing ссылка на презу
-- https://www.figma.com/design/IIJonYPHZd2hY1n3XgJDYu?node-id=1-2 фигма
+- https://www.figma.com/design/IIJonYPHZd2hY1n3XgJDYu?node-id=18-69 фигма
 - поиск другого города через форму;
 - надпись «Загружаем погоду…» во время загрузки;
 - понятные сообщения, если город не найден или API недоступен;
